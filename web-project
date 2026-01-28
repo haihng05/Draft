@@ -1,0 +1,3 @@
+git checkout -b feature/ui      # A
+git checkout -b feature/backend # B
+git checkout -b feature/api      # C
